@@ -1,5 +1,3 @@
-# DOCUMENTATION
-
 The following is a list of lints run on each certificate at this time.
 
 **Lint Name** | **Description** | **Providence**
