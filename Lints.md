@@ -73,7 +73,7 @@ ext_ian_uri_relative | the name must not be a relative uri | RFC 5280: 4.2.1.7
 ext_key_usage_cert_sign_without_ca | if the keyCertSign bit is asserted, then the cA bit MUST also be asserted | RFC 5280: 4.2.1.3 & 4.2.1.9
 ext_key_usage_not_critical | SHOULD mark this extension as critical | RFC 5280: 4.2.1.3
 ext_key_usage_without_bits | when included, at least one bit must be set to 1 | RFC 5280: 4.2.1.3
-ext_name_constraints_not_critical | If it is included, conforming CAs must mark the name constrains extension as critical. | RFC 5280: 4.2.1.10
+ext_name_constraints_not_critical | If it is included, conforming CAs must mark the name constraints extension as critical. | RFC 5280: 4.2.1.10
 ext_name_constraints_not_in_ca | The name constraints extension must only be used in CA certificates | RFC 5280: 4.2.1.10
 ext_policy_constraints_empty | Conforming CAs MUST NOT issue certificates where policy constraints is an empty sequence. That is, either the inhibitPolicyMapping field or the requireExplicityPolicy field MUST be present | RFC 5280: 4.2.1.11
 ext_policy_constraints_not_critical | Conforming CAs must mark the policy constraints extension as critical. | RFC 5280: 4.2.1.11
